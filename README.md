@@ -1,7 +1,10 @@
-# My Project
+# Project Title
+- My Project
 
-- My first project based on agile process
-## Authors
+## Project Description
+- My first project based on agile model.
+
+## Team Members
 
 - [Sopan Gavali](https://github.com/SopanGavali25/My-project)
 
@@ -10,12 +13,14 @@
 - [Aryan Bhosekar](https://github.com/SopanGavali25/My-project)
 
 - [Kartik Bibwe](https://github.com/SopanGavali25/My-project)
-## 🛠 Skills
+
+
+## Tools & Technologies
 - Github
 - jira Software
 
 
-## 🚀 About me
+## About me
 i am computer science student.
 from sarhad college of arts,commmerce and science
 
